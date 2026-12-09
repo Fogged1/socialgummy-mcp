@@ -1,0 +1,39 @@
+{
+  "name": "@socialgummy/mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server for SocialGummy — connect your Project Brain, Hook Lab, and Content Calendar to Google Antigravity, Gemini CLI, Claude, ChatGPT, and Cursor.",
+  "type": "module",
+  "bin": {
+    "socialgummy-mcp": "bin/socialgummy-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "smithery.yaml",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "socialgummy",
+    "ai-marketing",
+    "social-media",
+    "content-calendar",
+    "claude",
+    "chatgpt",
+    "gemini",
+    "cursor",
+    "antigravity"
+  ],
+  "author": "SocialGummy <support@socialgummy.com>",
+  "license": "MIT",
+  "homepage": "https://www.socialgummy.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fogged1/socialgummy-mcp.git"
+  }
+}

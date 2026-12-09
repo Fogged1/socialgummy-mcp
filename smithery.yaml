@@ -1,0 +1,19 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - socialgummyApiKey
+    properties:
+      socialgummyApiKey:
+        type: string
+        title: SocialGummy API Key
+        description: Generate an API key at https://www.socialgummy.com/dashboard/settings?tab=mcp
+  commandFunction: |-
+    (config) => ({
+      command: "npx",
+      args: ["-y", "@socialgummy/mcp"],
+      env: {
+        SOCIALGUMMY_API_KEY: config.socialgummyApiKey
+      }
+    })
