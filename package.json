@@ -1,6 +1,6 @@
 {
   "name": "@socialgummy/mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Official Model Context Protocol (MCP) server for SocialGummy — connect your Project Brain, Hook Lab, and Content Calendar to Google Antigravity, Gemini CLI, Claude, ChatGPT, and Cursor.",
   "type": "module",
   "bin": {

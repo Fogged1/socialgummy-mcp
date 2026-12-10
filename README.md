@@ -5,8 +5,8 @@ Official **Model Context Protocol (MCP)** server for [SocialGummy](https://www.s
 Connect your **SocialGummy Project Brain**, **Hook Lab**, and **Content Calendar** directly to **Google Antigravity**, **Gemini CLI**, **Claude Code / Claude Desktop**, **ChatGPT**, **Cursor**, and **Windsurf**.
 
 - **Remote Streamable HTTP Endpoint:** `https://www.socialgummy.com/api/mcp`
-- **Protocol Version:** `2025-03-26` (Streamable HTTP + `stdio` bridge via `npx`)
-- **Get an API Key:** [https://www.socialgummy.com/dashboard/settings?tab=mcp](https://www.socialgummy.com/dashboard/settings?tab=mcp) (50 free credits, no credit card required)
+- **Protocol Version:** `2026-07-28` (Dual-Era Streamable HTTP + `stdio` bridge via `npx`)
+- **Authentication:** 1-click **OAuth 2.1 + PKCE** (Claude & ChatGPT Connectors) or API Key from [Settings → MCP & API](https://www.socialgummy.com/dashboard/settings?tab=mcp) (50 free credits, no credit card required)
 
 ## Available Tools
 

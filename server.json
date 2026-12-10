@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
   "name": "io.github.fogged1/socialgummy-mcp",
   "description": "Connect your SocialGummy Project Brain, Hook Lab, and Content Calendar to Google Antigravity, Gemini CLI, Claude, ChatGPT, and Cursor.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://www.socialgummy.com/mcp",
   "repository": {
     "url": "https://github.com/Fogged1/socialgummy-mcp",
@@ -26,7 +26,7 @@
     {
       "registryType": "npm",
       "identifier": "@socialgummy/mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": {
         "type": "stdio"
       },

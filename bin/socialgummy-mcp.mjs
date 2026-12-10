@@ -40,7 +40,7 @@ async function forwardMessage(line) {
     const headers = {
       "Content-Type": "application/json",
       Accept: "application/json",
-      "MCP-Protocol-Version": "2025-03-26",
+      "MCP-Protocol-Version": "2026-07-28",
     }
     if (API_KEY) {
       headers.Authorization = `Bearer ${API_KEY}`
