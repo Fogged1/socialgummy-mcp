@@ -1,6 +1,8 @@
 # SocialGummy MCP Server (`@socialgummy/mcp`)
 
-Official **Model Context Protocol (MCP)** server for [SocialGummy](https://www.socialgummy.com) - the all-in-one AI social media content studio, carousel designer, UGC video creator, Reddit & X lead hunter, and content calendar built for solo founders, indie developers, and lean teams.
+[![HostedMCP checks](https://api.hostedmcp.org/v1/badge/server/fogged1/socialgummy-mcp.svg)](https://hostedmcp.org/servers/fogged1/socialgummy-mcp/checks)
+
+Official **Model Context Protocol (MCP)** server for [SocialGummy](https://www.socialgummy.com) - the all-in-one AI content creation studio, carousel designer, UGC video creator, Reddit & X lead hunter, and content calendar built for solo founders, indie developers, and lean teams.
 
 Connect your **SocialGummy Project Brain**, **Hook Lab**, and **Content Calendar** directly to **Claude (Web, Desktop, and Code)**, **ChatGPT Connectors**, **Google Antigravity IDE**, **Gemini CLI**, **Cursor**, **Windsurf**, and **VS Code / VSCodium**.
 
