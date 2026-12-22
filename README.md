@@ -2,7 +2,7 @@
 
 [![HostedMCP checks](https://api.hostedmcp.org/v1/badge/server/fogged1/socialgummy-mcp.svg)](https://hostedmcp.org/servers/fogged1/socialgummy-mcp/checks)
 
-Official **Model Context Protocol (MCP)** server and **Gemini CLI Extension** for [SocialGummy](https://www.socialgummy.com) (operated by **Nanograx**) — the all-in-one AI social content studio, carousel renderer, AI image & UGC video studio, Reddit lead hunter, and multi-platform auto-publishing calendar built for founders, indie developers, and creators.
+Official **Model Context Protocol (MCP)** server for [SocialGummy](https://www.socialgummy.com) (operated by **Nanograx**) — the all-in-one AI social content studio, carousel renderer, AI image & UGC video studio, Reddit lead hunter, and multi-platform auto-publishing calendar built for founders, indie developers, and creators.
 
 Connect your **SocialGummy Project Brains**, **Carousel Templates**, **Hook Lab**, **Media Library**, **Lead Hunter**, and **Content Calendar** directly to **ChatGPT**, **Claude (Web, Desktop & Code)**, **Gemini CLI**, **Google Antigravity**, **Grok / Grok Bot**, **Cursor**, **Windsurf**, and **VS Code**.
 
@@ -39,11 +39,6 @@ See the full interactive reference at [https://www.socialgummy.com/mcp](https://
 
 ## Quick Setup
 
-### Gemini CLI (1-Command Extension Install)
-```bash
-gemini extensions install https://github.com/Fogged1/socialgummy-mcp
-```
-
 ### ChatGPT / Claude / Grok (1-Click OAuth 2.1)
 Add a remote MCP connector with:
 ```text
@@ -54,6 +49,11 @@ Click **Connect** and approve via OAuth 2.1 — no API key copy-pasting required
 ### Claude Code CLI
 ```bash
 claude mcp add --transport http socialgummy https://www.socialgummy.com/api/mcp
+```
+
+### Gemini CLI
+```bash
+gemini extensions install https://github.com/Fogged1/socialgummy-mcp
 ```
 
 ### Cursor / Windsurf / Antigravity (Streamable HTTP)
