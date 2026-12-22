@@ -4,7 +4,7 @@
 
 [![HostedMCP checks](https://api.hostedmcp.org/v1/badge/server/fogged1/socialgummy-mcp.svg)](https://hostedmcp.org/servers/fogged1/socialgummy-mcp/checks)
 
-Official **Model Context Protocol (MCP)** server for [SocialGummy](https://www.socialgummy.com) (operated by **Nanograx**) — the all-in-one AI social content studio, carousel renderer, AI image & UGC video studio, Reddit lead hunter, and multi-platform auto-publishing calendar built for founders, indie developers, and creators.
+Official **Model Context Protocol (MCP)** server for [SocialGummy](https://www.socialgummy.com) (operated by **Nanograx**) — the all-in-one AI social content studio, carousel renderer, UGC video studio, Reddit lead hunter, and multi-platform auto-publishing calendar built for founders, indie developers, and creators.
 
 Connect your **SocialGummy Project Brains**, **Carousel Templates**, **Hook Lab**, **Media Library**, **Lead Hunter**, and **Content Calendar** directly to **ChatGPT**, **Claude (Web, Desktop & Code)**, **Gemini CLI**, **Google Antigravity**, **Grok / Grok Bot**, **Cursor**, **Windsurf**, and **VS Code**.
 
@@ -25,13 +25,13 @@ Connect your **SocialGummy Project Brains**, **Carousel Templates**, **Hook Lab*
 
 ---
 
-## Tools Overview (34 Tools)
+## Tools Overview (33 Tools)
 
 | Category | Tools |
 |---|---|
 | **Project Brains & Channels** | `list_projects`, `get_project_context`, `update_project_context`, `delete_project`, `list_content_channels`, `create_content_channel`, `update_content_channel`, `delete_content_channel`, `get_credits` |
 | **Carousels, Templates & Hooks** | `list_templates`, `create_carousel_template`, `delete_template`, `list_slide_styles`, `render_carousel_from_template`, `batch_create_carousel_posts`, `list_hooks`, `save_hooks_to_lab` |
-| **Media, AI Images & Video** | `list_media_library`, `create_upload_urls`, `delete_media`, `generate_ai_image` (5 credits/img), `create_video_job` (5 credits), `get_video_job_status` |
+| **Media & Video** | `list_media_library`, `create_upload_urls`, `delete_media`, `create_video_job` (5 credits), `get_video_job_status` |
 | **Calendar & Direct Publishing** | `list_connected_accounts`, `list_calendar`, `preview_post_slides`, `schedule_post`, `cross_post`, `update_calendar_post`, `delete_calendar_post`, `publish_post_now`, `get_publish_logs`, `mark_calendar_post_synced` |
 | **Lead Hunter** | `hunt_leads` (15 credits per successful search; 0 credits if no leads found) |
 
