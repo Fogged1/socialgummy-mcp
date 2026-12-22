@@ -2,6 +2,7 @@
 
 # SocialGummy MCP Server (`@socialgummy/mcp`)
 
+[![SocialGummy MCP server](https://glama.ai/mcp/servers/Fogged1/socialgummy-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Fogged1/socialgummy-mcp)
 [![HostedMCP checks](https://api.hostedmcp.org/v1/badge/server/fogged1/socialgummy-mcp.svg)](https://hostedmcp.org/servers/fogged1/socialgummy-mcp/checks)
 [![SocialGummy MCP server](https://glama.ai/mcp/servers/Fogged1/socialgummy-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Fogged1/socialgummy-mcp)
 
