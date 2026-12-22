@@ -1,3 +1,5 @@
+![SocialGummy MCP Server](./assets/banner.png)
+
 # SocialGummy MCP Server (`@socialgummy/mcp`)
 
 [![HostedMCP checks](https://api.hostedmcp.org/v1/badge/server/fogged1/socialgummy-mcp.svg)](https://hostedmcp.org/servers/fogged1/socialgummy-mcp/checks)
