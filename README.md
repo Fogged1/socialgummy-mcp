@@ -26,6 +26,19 @@ Connect your **SocialGummy Project Brains**, **Carousel Templates**, **Hook Lab*
 
 ---
 
+## What This Connector Can Do (Actions & Permissions)
+
+Before connecting SocialGummy, review what tools in this MCP server can do in your account:
+
+- **Read & inspect:** View your Project Brains, Content Channels, credit balance, Media Library, Carousel Templates, Hook Lab, Slide Styles, connected social accounts, Content Calendar, and publish logs.
+- **Create & update:** Create or edit Project Brains, Content Channels, Carousel Templates, hooks, signed media upload URLs, rendered 9:16 carousel slides, and scheduled calendar posts.
+- **Publish & send to external platforms:** Schedule posts for automatic publishing (`schedule_post`, `cross_post`, `batch_create_carousel_posts`) or immediately publish posts (`publish_post_now`) to connected TikTok (Drafts or Direct Post), LinkedIn, Pinterest, and Bluesky accounts. X and Reddit remain manual.
+- **Delete permanently:** Permanently delete scheduled calendar posts (`delete_calendar_post`), Carousel Templates (`delete_template`), uploaded media files (`delete_media`), Content Channels (`delete_content_channel`), or an entire Project Brain (`delete_project`, requires `confirm: true`).
+- **Spend account credits:** 31 of 33 tools cost 0 credits. Two tools consume existing SocialGummy credits from your balance (no payment cards are charged via MCP): `create_video_job` (5 credits per render) and `hunt_leads` (15 credits per successful Reddit lead hunt; 0 credits if no leads are found).
+- **Access control:** Does not change passwords, billing plans, or account access settings. Uses OAuth 2.1 or a revocable API key; you can disconnect at any time.
+
+---
+
 ## Tools Overview (33 Tools)
 
 | Category | Tools |
