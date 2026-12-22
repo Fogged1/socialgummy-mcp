@@ -1,0 +1,11 @@
+{
+  "name": "socialgummy",
+  "version": "1.0.2",
+  "description": "AI social content studio, carousel renderer, Reddit lead hunter, and multi-platform publisher for founders and creators.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "socialgummy": {
+      "httpUrl": "https://www.socialgummy.com/api/mcp"
+    }
+  }
+}
